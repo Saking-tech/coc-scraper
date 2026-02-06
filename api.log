@@ -1,0 +1,520 @@
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started parent process [117952]
+INFO:     Started server process [117959]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117965]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117967]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117961]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117966]
+INFO:     Started server process [117962]
+INFO:     Waiting for application startup.
+INFO:     Waiting for application startup.
+INFO:     Started server process [117969]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117955]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117968]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117964]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117956]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117963]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117960]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117958]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Started server process [117970]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Started server process [117957]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:39004 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39216 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57264 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 253 Locations
+INFO:     127.0.0.1:36780 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46522 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59152 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:59144 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 253 Locations
+INFO:     127.0.0.1:50234 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53116 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47146 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 253 Locations
+INFO:     127.0.0.1:38946 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48574 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45616 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #2PQV92V98
+🏆 Saved Group: #8YL2CCLC
+🏆 Saved Group: #2R289RRPV
+🏆 Saved Group: #9RCR9YPL
+🏆 Saved Group: #2JQV0QUVY
+🏆 Saved Group: #2J0CL89GL
+🏆 Saved Group: #9YGVY00L
+🏆 Saved Group: #2QGC8CV2R
+🏆 Saved Group: #YCGCCJV9
+🏆 Saved Group: #LUGQUJJY
+🏆 Saved Group: #C9CR89U
+🏆 Saved Group: #22Q0UQ90G
+🏆 Saved Group: #2Y9JVVCR8
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:39002 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55462 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48164 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:42720 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35780 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56220 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #9GPLPUVR
+🏆 Saved Group: #2P9LG8098
+🏆 Saved Group: #2R29UYL0Q
+🏆 Saved Group: #2GRC9QLCJ
+🏆 Saved Group: #2PJ8PV0P
+🏆 Saved Group: #JYYCJJ2G
+🏆 Saved Group: #2RR020P8R
+🏆 Saved Group: #99LQR0UU
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:57662 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40422 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56154 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:32770 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36790 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🏆 Saved Group: #U908PPRG
+🏆 Saved Group: #YQ2J00LR
+🏆 Saved Group: #2GPC2JYR2
+🏆 Saved Group: #2GU2CQUJ2
+🏆 Saved Group: #2P0882C9Q
+🏆 Saved Group: #RYGRUV90
+🏆 Saved Group: #PUY2C2PG
+🏆 Saved Group: #2QYPU8QQL
+🏆 Saved Group: #QVRGL9J9
+🏆 Saved Group: #2PGQ8UJUR
+🏆 Saved Group: #2PUQGY8QQ
+INFO:     127.0.0.1:60028 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:34082 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52418 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🏆 Saved Group: #V8LQ0PRL
+🏆 Saved Group: #2JY99GJV9
+🏆 Saved Group: #VCQ0RRL8
+🏆 Saved Group: #20R990RQ
+🏆 Saved Group: #22RY08Q8G
+🏆 Saved Group: #QQ98CLC9
+🏆 Saved Group: #2R9URP2PU
+🏆 Saved Group: #2YJQ0C09P
+🏆 Saved Group: #2Q20G2P98
+🏆 Saved Group: #R0GGQ2J8
+🏆 Saved Group: #VGUYPUP
+🏆 Saved Group: #2G2CPRRUG
+🏆 Saved Group: #J9J8YR2P
+🏆 Saved Group: #GVPGQR8
+🏆 Saved Group: #2JLCUJ2Q9
+🏆 Saved Group: #2GYCJVQ80
+🏆 Saved Group: #GGCYG0CQ
+🏆 Saved Group: #P898U8UJ
+🏆 Saved Group: #2JJ8LLRL2
+🏆 Saved Group: #28R28VV9
+🏆 Saved Group: #P8JC9P98
+🏆 Saved Group: #PP28P8JV
+🏆 Saved Group: #2JRJRRCCL
+🏆 Saved Group: #20GURLV9
+🏆 Saved Group: #C0UGRQUY
+🏆 Saved Group: #Y9LPPVJ9
+🏆 Saved Group: #GV29CCQ2
+🏆 Saved Group: #92LYQL9
+🏆 Saved Group: #2R8QR0QP0
+🏆 Saved Group: #8RJVG208
+🏆 Saved Group: #2JURY09CR
+🏆 Saved Group: #2Y2U8QPU0
+🏆 Saved Group: #2JPJQ2VLJ
+🏆 Saved Group: #2QQCY2RP9
+🏆 Saved Group: #2JVJ2UC8Y
+🏆 Saved Group: #YJYGGRVY
+🏆 Saved Group: #VVPC0JCV
+🏆 Saved Group: #2J8VUGUUU
+🏆 Saved Group: #2R0UQVYUL
+🏆 Saved Group: #29JVL9G28
+🏆 Saved Group: #JQ2GUQ8
+🏆 Saved Group: #V9GC8Y2C
+🏆 Saved Group: #2JC2RLVUL
+🏆 Saved Group: #P09J2JLU
+🏆 Saved Group: #22CRUG890
+🏆 Saved Group: #2C20P2VR9
+🏆 Saved Group: #22YP2VVUP
+🏆 Saved Group: #Y2PJL8G0
+🏆 Saved Group: #2LQLYY92C
+🏆 Saved Group: #2YCVCQJL0
+🏆 Saved Group: #29JCGLQQ8
+🏆 Saved Group: #2R9Q9LQ2R
+🏆 Saved Group: #2RLQJGPGP
+🏆 Saved Group: #2J8CCLV9Q
+🏆 Saved Group: #2C2VYCGJ9
+🏆 Saved Group: #G92RCCJ
+🏆 Saved Group: #2JUPGP8VP
+🏆 Saved Group: #2RUYJ0C8C
+🏆 Saved Group: #L2UUYJG0
+🏆 Saved Group: #2L9JRP8C9
+🏆 Saved Group: #YUGRYC8Q
+🏆 Saved Group: #29YVGJ9PY
+🏆 Saved Group: #2J9CVGV9J
+🏆 Saved Group: #RV0URP22
+🏆 Saved Group: #2LGPPUR00
+🏆 Saved Group: #2GJU0GRR2
+🏆 Saved Group: #ULG2Y0R
+🏆 Saved Group: #2G2J0JQCV
+🏆 Saved Group: #PYQQV2Q8
+🏆 Saved Group: #YLY0PCJU
+🏆 Saved Group: #2Q0J9PGU2
+🏆 Saved Group: #YRCUVUJQ
+🏆 Saved Group: #GCGL9PUY
+🏆 Saved Group: #2CYVQQPGQ
+🏆 Saved Group: #2PLYGC9VY
+🏆 Saved Group: #28UGY8PPQ
+🏆 Saved Group: #2C20VQGLV
+🏆 Saved Group: #GCLQY08J
+🏆 Saved Group: #JCL99R00
+🏆 Saved Group: #QJU2GJ9Y
+🏆 Saved Group: #VUVV2JY
+🏆 Saved Group: #2JY0CR8YC
+🏆 Saved Group: #2YPULUU2
+🏆 Saved Group: #QJCRV2VV
+🏆 Saved Group: #P90Y02YV
+🏆 Saved Group: #LQU9YLRL
+🏆 Saved Group: #2JVL09C0C
+🏆 Saved Group: #YUQUGLQR
+🏆 Saved Group: #PGUUUUL
+🏆 Saved Group: #2GLQ0JLUQ
+🏆 Saved Group: #2R0LYRPUJ
+🏆 Saved Group: #2UPPQ8PU
+🏆 Saved Group: #L8U299RP
+🏆 Saved Group: #20UPJQQG
+🏆 Saved Group: #2Y298RPYY
+🏆 Saved Group: #G9CCUC0V
+🏆 Saved Group: #2LLCLRYRQ
+🏆 Saved Group: #2PC0U90UC
+🏆 Saved Group: #20LQ8UR0
+🏆 Saved Group: #2GVL0LYGR
+🏆 Saved Group: #22Q02QGUG
+🏆 Saved Group: #2GPQG8JYC
+🏆 Saved Group: #RU8QJ08U
+🏆 Saved Group: #2YUPCGVV0
+🏆 Saved Group: #9R2QQJG9
+🏆 Saved Group: #2JG08LL2Y
+🏆 Saved Group: #Y2P9YU8Y
+🏆 Saved Group: #22VP8PJLY
+🏆 Saved Group: #2LGR92C0R
+🏆 Saved Group: #9UYP9R8
+🏆 Saved Group: #2900PRJPV
+🏆 Saved Group: #2RVGR08PY
+🏆 Saved Group: #98LL8JQ9
+🏆 Saved Group: #QQC82C0R
+🏆 Saved Group: #2LJV22PYG
+🏆 Saved Group: #2GYPUGLGU
+🏆 Saved Group: #PVY2VY98
+🏆 Saved Group: #2JLJCCPPV
+🏆 Saved Group: #22URYQL0R
+🏆 Saved Group: #2JLVY09U0
+🏆 Saved Group: #29U89PL99
+🏆 Saved Group: #2QLV2J2CY
+🏆 Saved Group: #29P2U2UYY
+🏆 Saved Group: #9R9VJQYU
+🏆 Saved Group: #LU89CU9Q
+🏆 Saved Group: #9RVU9CVG
+🏆 Saved Group: #2JQCLYUC9
+🏆 Saved Group: #8YRQL0G9
+🏆 Saved Group: #C9RQJRG9
+🏆 Saved Group: #2RGLLGVY
+🏆 Saved Group: #LJGCRRCR
+INFO:     127.0.0.1:60506 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:57574 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🏆 Saved Group: #2YCL2CY09
+🏆 Saved Group: #288GC20G0
+🏆 Saved Group: #LCLJP89Q
+🏆 Saved Group: #2P9Q82PJR
+🏆 Saved Group: #2LG8G99R9
+🏆 Saved Group: #QR8P9YRC
+🏆 Saved Group: #2GRQQPUGR
+🏆 Saved Group: #Y2UC928
+🏆 Saved Group: #82URJC9U
+🏆 Saved Group: #2RCRU9JRJ
+INFO:     127.0.0.1:33784 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32920 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #2GRPYGJU2
+🏆 Saved Group: #2LLRGU22J
+🏆 Saved Group: #2YLJCYYQ0
+🏆 Saved Group: #2J2009UCP
+🏆 Saved Group: #2JJJ92V0R
+🏆 Saved Group: #2Q2QQ9209
+🏆 Saved Group: #2C9YQL20Q
+🏆 Saved Group: #V2U0GP89
+🏆 Saved Group: #P0VUGRQ9
+🏆 Saved Group: #Q0YUGGRQ
+🏆 Saved Group: #QUYV2UR
+🏆 Saved Group: #2G22GVLCR
+🏆 Saved Group: #2P9G8LCCU
+🏆 Saved Group: #9C8G22PY
+🏆 Saved Group: #280QCLLC8
+🏆 Saved Group: #2GG0Q9LY
+🏆 Saved Group: #2JL28LU88
+🏆 Saved Group: #LYPLGCVC
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:60580 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53864 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🏆 Saved Group: #2QLUPY8Q0
+🏆 Saved Group: #92VLV2C2
+🏆 Saved Group: #JU8V2J88
+🏆 Saved Group: #J2PY2YGC
+🏆 Saved Group: #2VY8QJ9P
+🏆 Saved Group: #QVPGRR9R
+🏆 Saved Group: #29QPJ229Y
+🏆 Saved Group: #2JU0RGR0R
+🏆 Saved Group: #RQ82PG2L
+🏆 Saved Group: #2JQGJJGR9
+🏆 Saved Group: #UQJUC9U
+🏆 Saved Group: #2GJJRRCQR
+🏆 Saved Group: #Q9UJJRCC
+🏆 Saved Group: #VCQL288J
+🏆 Saved Group: #2J9JCYYCJ
+🏆 Saved Group: #JVYPGYUP
+🏆 Saved Group: #2JRPQVGJP
+🏆 Saved Group: #2JUL0VQV
+🏆 Saved Group: #CYY0LGVR
+🏆 Saved Group: #QLUCL0CU
+🏆 Saved Group: #2PL2QV8U8
+🏆 Saved Group: #22G0QPC2G
+🏆 Saved Group: #2LRRLVRC2
+🏆 Saved Group: #2G0PQR88G
+🏆 Saved Group: #2QUYVUUJU
+INFO:     127.0.0.1:38306 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:38240 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44566 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🏆 Saved Group: #28Q8URLJ
+🏆 Saved Group: #2G9QPQLY2
+🏆 Saved Group: #2RYYUGC9P
+🏆 Saved Group: #QRRUPLGY
+🏆 Saved Group: #2GCQ92YQL
+🏆 Saved Group: #2YVRQLJ2Y
+🏆 Saved Group: #8RY8Y0VG
+🏆 Saved Group: #2YCGVLUCQ
+🏆 Saved Group: #9VYCR8Q0
+🏆 Saved Group: #2JY8G90G8
+🏆 Saved Group: #28GRP2Y
+🏆 Saved Group: #29CGYQQ8G
+🏆 Saved Group: #2GYQL829C
+🏆 Saved Group: #JRQJ99CU
+🏆 Saved Group: #VU8YRG22
+🏆 Saved Group: #9P8J8J8Y
+🏆 Saved Group: #8VLGV90
+🏆 Saved Group: #2C8J2YPUU
+🏆 Saved Group: #UL2V20YR
+🏆 Saved Group: #2Q09R8CV
+🏆 Saved Group: #2LULPYUVU
+🏆 Saved Group: #2GC8G0U2U
+🏆 Saved Group: #2QVRU22YC
+🏆 Saved Group: #2R28UCP0R
+🏆 Saved Group: #2R0G2JVCP
+🏆 Saved Group: #2GGQ982J0
+🏆 Saved Group: #YVGLLGJ8
+🏆 Saved Group: #2GRC90V8V
+🏆 Saved Group: #90QU8Q89
+🏆 Saved Group: #2YGCG0ULC
+🏆 Saved Group: #LGR9VPJC
+🏆 Saved Group: #2G9PVLPU0
+🏆 Saved Group: #U2JVYQ9
+🏆 Saved Group: #P8RU898U
+🏆 Saved Group: #9V92QL8L
+🏆 Saved Group: #2P89YYPQ
+🏆 Saved Group: #2G0JUUJL0
+🏆 Saved Group: #2L82VQV98
+🏆 Saved Group: #QPL2GCP
+🏆 Saved Group: #99RQR8CU
+🏆 Saved Group: #VL9R0V8J
+🏆 Saved Group: #2L8UUUQJ0
+🏆 Saved Group: #2L8JCLQQP
+🏆 Saved Group: #2Q2UCGL2Y
+🏆 Saved Group: #PVV0CJ8G
+🏆 Saved Group: #2GPPGP2RC
+🏆 Saved Group: #8J9PR2G2
+🏆 Saved Group: #2YVJ2QGLU
+🏆 Saved Group: #9QC9LJ8R
+🏆 Saved Group: #2RRUU9CR8
+🏆 Saved Group: #2JQCGUGRP
+🏆 Saved Group: #9UQG000C
+🏆 Saved Group: #20UUV2RLR
+🏆 Saved Group: #2GQ8YCQ0R
+🏆 Saved Group: #8CRYJPL
+🏆 Saved Group: #2GUGJYJYG
+🏆 Saved Group: #2GC9PGCRQ
+🏆 Saved Group: #28PCY0RYL
+🏆 Saved Group: #2YCYV8UP9
+🏆 Saved Group: #2GY0JPGQQ
+🏆 Saved Group: #RQUP8
+🏆 Saved Group: #9UJ2LPQU
+🏆 Saved Group: #2YGVU8R8L
+🏆 Saved Group: #2PUY2P8RL
+🏆 Saved Group: #PPRQ208J
+🏆 Saved Group: #2J8LJ0UC8
+🏆 Saved Group: #2RJRPV9R2
+🏆 Saved Group: #2RCLLPRJR
+🏆 Saved Group: #2C8PVCY29
+🏆 Saved Group: #UUC8JJGV
+🏆 Saved Group: #2QCRPJ2V9
+🏆 Saved Group: #2R2R2PQ98
+INFO:     127.0.0.1:46534 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #8GGQGUVV
+🏆 Saved Group: #2GGR0P80V
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:46406 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🏆 Saved Group: #88UCU9CJ
+🏆 Saved Group: #2LRGC02YL
+🏆 Saved Group: #2JYLYRCGL
+🏆 Saved Group: #2RJ9RC29R
+INFO:     127.0.0.1:35114 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🏆 Saved Group: #RPYR8PPP
+INFO:     127.0.0.1:47408 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:56640 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🏆 Saved Group: #2JCYL0Q9C
+INFO:     127.0.0.1:41564 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56246 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:50284 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47210 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38682 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #2RR8U0L92
+🏆 Saved Group: #VGGPGPJU
+🏆 Saved Group: #CV0L8GCJ
+🏆 Saved Group: #20LLVR02G
+🏆 Saved Group: #228GYULUQ
+🏆 Saved Group: #9R8YQ08V
+🏆 Saved Group: #Y88YY828
+🏆 Saved Group: #2RRUQGQG2
+🏆 Saved Group: #QGLJY9Q
+🏆 Saved Group: #2PV2LGLP0
+🏆 Saved Group: #2C89UPJPR
+🏆 Saved Group: #GUUCR2UG
+🏆 Saved Group: #YRVJ9UPJ
+🏆 Saved Group: #8PPLRLYG
+🏆 Saved Group: #2YCLQY229
+🏆 Saved Group: #2LY0PR2YP
+🏆 Saved Group: #RURJQLQY
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:59732 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40596 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48872 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:33250 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🏆 Saved Group: #2PRRV0922
+🏆 Saved Group: #902QCC28
+INFO:     127.0.0.1:35630 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59678 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #P0GJ8R8R
+🏆 Saved Group: #2GP8GGV99
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:33536 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46482 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #JR0UUPGU
+🏆 Saved Group: #Y99UQQ8R
+🏆 Saved Group: #2982PQV0C
+🏆 Saved Group: #92LYR999
+🏆 Saved Group: #GJ0URQ9C
+🏆 Saved Group: #2Y9CJ0CLC
+🏆 Saved Group: #CU9RQQ2G
+🏆 Saved Group: #2G0GYGCCL
+🏆 Saved Group: #2YGVG80YP
+🏆 Saved Group: #9P9P8Q00
+🏆 Saved Group: #P2Y08JC9
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:54974 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🏆 Saved Group: #2J8000Q9L
+🏆 Saved Group: #209VQPCGQ
+🏆 Saved Group: #20UV82R0R
+🏆 Saved Group: #2Q8RJGYR
+🏆 Saved Group: #2YCJ2LQJ0
+🏆 Saved Group: #2GQYV2VJJ
+🏆 Saved Group: #2UVRPQQU
+🏆 Saved Group: #2GJ2GPPGG
+🏆 Saved Group: #RQG0RGYV
+🏆 Saved Group: #YVPQ0U92
+🏆 Saved Group: #2Y8QR2CLL
+🏆 Saved Group: #2G88UR0JJ
+🏆 Saved Group: #2892Q2LCC
+🏆 Saved Group: #LRVRR9YU
+🏆 Saved Group: #2RJ99GQ8C
+🏆 Saved Group: #2RL22CYU2
+🏆 Saved Group: #RGL2G0GY
+🏆 Saved Group: #9QQQ9CC8
+🏆 Saved Group: #28UPYL2L9
+🏆 Saved Group: #2RG2G2GL0
+🏆 Saved Group: #CY9G8URP
+🏆 Saved Group: #9YVVPUYQ
+🏆 Saved Group: #CJ0LURLU
+🏆 Saved Group: #20YCCQ0QG
+🏆 Saved Group: #2GYL022J
+🏆 Saved Group: #2RJQYYJQU
+🏆 Saved Group: #2RC92PRLG
+🏆 Saved Group: #2C8PGYYUQ
+🏆 Saved Group: #2P90UQL0U
+🏆 Saved Group: #2JCL2P8JG
+🏆 Saved Group: #2LRLQ2VV8
+🏆 Saved Group: #2R28YGGYV
+🏆 Saved Group: #28RCP0LGY
+🏆 Saved Group: #RQV9RJYY
+🏆 Saved Group: #9Y9RQG88
+🏆 Saved Group: #J2QU028Y
+🏆 Saved Group: #2QCV9LV0G
+INFO:     127.0.0.1:56958 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50452 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #2G0Q8RGPP
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:37364 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+🏆 Saved Group: #2JV9PJCQ0
+🏆 Saved Group: #PQGJLQY0
+🏆 Saved Group: #88VP8L89
+🏆 Saved Group: #2GC28GPRQ
+INFO:     127.0.0.1:35770 - "POST /trigger/enrich HTTP/1.1" 200 OK
+🏆 Saved Group: #YLRGY8VR
+🏆 Saved Group: #2QG9298PV
+🏆 Saved Group: #RR2V8GLY
+🏆 Saved Group: #2R29YJVYC
+🏆 Saved Group: #202UGY98C
+🏆 Saved Group: #9YJVLG0
+🏆 Saved Group: #2P2RGGCR2
+🏆 Saved Group: #2YV2QQ28C
+🏆 Saved Group: #20JQPPYV8
+🏆 Saved Group: #2RU29QQYJ
+INFO:     127.0.0.1:49820 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK
+🏆 Saved Group: #9YYRPL2
+🏆 Saved Group: #2RJQUYQQ2
+🏆 Saved Group: #9PPPC8C2
+🏆 Saved Group: #2GLCV2UPR
+🏆 Saved Group: #89GR8PRP
+🚀 Launching Grid Search: 0 Locations
+INFO:     127.0.0.1:60956 - "POST /trigger/grid_discovery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38904 - "POST /trigger/enrich HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57734 - "POST /trigger/smart_cwl HTTP/1.1" 200 OK

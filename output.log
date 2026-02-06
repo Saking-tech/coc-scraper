@@ -1,0 +1,148 @@
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started parent process [117746]
+INFO:     Started server process [117765]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117763]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117751]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117757]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117754]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117756]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Started server process [117758]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117755]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117761]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117764]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Started server process [117762]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117759]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117752]
+INFO:     Waiting for application startup.
+INFO:     Started server process [117750]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Started server process [117753]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Started server process [117760]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Application startup complete.
+INFO:     Received SIGINT, exiting.
+INFO:     Terminated child process [117750]
+INFO:     Terminated child process [117751]
+INFO:     Terminated child process [117752]
+INFO:     Terminated child process [117753]
+INFO:     Terminated child process [117754]
+INFO:     Terminated child process [117755]
+INFO:     Terminated child process [117756]
+INFO:     Terminated child process [117757]
+INFO:     Terminated child process [117758]
+INFO:     Shutting down
+INFO:     Terminated child process [117759]
+INFO:     Terminated child process [117760]
+INFO:     Terminated child process [117761]
+INFO:     Terminated child process [117762]
+INFO:     Terminated child process [117763]
+INFO:     Terminated child process [117764]
+INFO:     Terminated child process [117765]
+INFO:     Waiting for child process [117750]
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117752]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117765]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117751]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117763]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117750]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117753]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117757]
+INFO:     Waiting for child process [117751]
+INFO:     Waiting for child process [117752]
+INFO:     Waiting for child process [117753]
+INFO:     Waiting for child process [117754]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117756]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117754]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117760]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117758]
+INFO:     Waiting for child process [117755]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117755]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117761]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117764]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117762]
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [117759]
+INFO:     Waiting for child process [117756]
+INFO:     Waiting for child process [117757]
+INFO:     Waiting for child process [117758]
+INFO:     Waiting for child process [117759]
+INFO:     Waiting for child process [117760]
+INFO:     Waiting for child process [117761]
+INFO:     Waiting for child process [117762]
+INFO:     Waiting for child process [117763]
+INFO:     Waiting for child process [117764]
+INFO:     Waiting for child process [117765]
+INFO:     Stopping parent process [117746]
