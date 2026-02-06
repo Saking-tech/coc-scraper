@@ -6348,4 +6348,13 @@ curl: (7) Failed to connect to localhost port 8000 after 1 ms: Couldn't connect 
 {"status":"Enriching 2 clans with TH Data"}  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    45  100    45    0     0    142      0 --:--:-- --:--:-- --:--:--   142
+{"status":"Queued CWL check for 39759 clans"}  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0100    52  100    52    0     0     13      0  0:00:04  0:00:03  0:00:01    13
+{"status":"Grid Discovery Started","tasks_queued":0}  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    43  100    43    0     0   3054      0 --:--:-- --:--:-- --:--:--  3071
+{"status":"Enriching 2 clans with TH Data"}  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    45  100    45    0     0    107      0 --:--:-- --:--:-- --:--:--   107
 {"status":"Queued CWL check for 39759 clans"}

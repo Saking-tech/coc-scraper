@@ -1,0 +1,19 @@
+# Secrets (NEVER commit these)
+.env
+
+# Python System Files
+__pycache__/
+*.py[cod]
+venv/
+
+# Logs and Data Dumps
+*.log
+*.csv
+*.sql
+*.txt
+
+# Runtime Flags
+stop.txt
+
+# OS Files
+.DS_Store
